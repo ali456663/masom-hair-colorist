@@ -1,0 +1,90 @@
+import { Link, useParams } from 'react-router-dom';
+import { ArrowRight, Calendar, Clock, MessageCircle } from 'lucide-react';
+import { blogPosts } from '../data/blog';
+import { buildWhatsAppUrl } from '../utils/whatsapp';
+import { usePageMeta } from '../hooks/usePageMeta';
+
+export function BlogPostPage() {
+  const { slug } = useParams();
+  const post = blogPosts.find((p) => p.slug === slug);
+
+  usePageMeta(post?.title ?? 'مقاله پیدا نشد', post?.excerpt);
+
+  if (!post) {
+    return (
+      <div className="mx-auto max-w-3xl px-4 py-20 text-center">
+        <h1 className="text-2xl font-bold text-[#2A211C]">مقاله مورد نظر پیدا نشد</h1>
+        <Link
+          to="/blog"
+          className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-[#8A6234] underline"
+        >
+          بازگشت به وبلاگ
+        </Link>
+      </div>
+    );
+  }
+
+  return (
+    <article className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
+      <Link
+        to="/blog"
+        className="inline-flex items-center gap-1.5 text-xs font-bold text-[#8A6234] hover:text-[#2A211C]"
+      >
+        <ArrowRight className="h-4 w-4" />
+        <span>بازگشت به همه مقالات</span>
+      </Link>
+
+      <header className="mt-5 space-y-4 border-b border-[#E7DCCE] pb-6">
+        <div className="flex flex-wrap items-center gap-4 text-xs text-[#7B6B60]">
+          <span className="inline-flex items-center gap-1">
+            <Calendar className="h-3.5 w-3.5 text-[#9A7142]" />
+            {post.date}
+          </span>
+          <span className="inline-flex items-center gap-1">
+            <Clock className="h-3.5 w-3.5 text-[#9A7142]" />
+            {post.readTime}
+          </span>
+        </div>
+        <h1 className="text-2xl font-extrabold leading-10 text-[#2A211C] sm:text-3xl">
+          {post.title}
+        </h1>
+        <p className="text-base leading-8 text-[#594A42]">{post.excerpt}</p>
+      </header>
+
+      <div className="mt-8 space-y-8">
+        {post.sections.map((section) => (
+          <section key={section.heading} className="space-y-2.5">
+            <h2 className="text-xl font-bold text-[#2A211C]">{section.heading}</h2>
+            <p className="text-base leading-8 text-[#4B3D35]">{section.body}</p>
+          </section>
+        ))}
+      </div>
+
+      <div className="mt-12 rounded-3xl bg-[#F3ECE1] p-6 sm:p-8">
+        <h2 className="text-lg font-bold text-[#2A211C]">
+          نیاز به مشاوره تخصصی برای موهای خودتان دارید؟
+        </h2>
+        <p className="mt-2 text-sm leading-7 text-[#594A42]">
+          برای دریافت مشاوره رایگان و رزرو نوبت در دماوند و ابسرد در واتساپ پیام بدهید.
+        </p>
+        <div className="mt-5 flex flex-wrap gap-3">
+          <a
+            href={buildWhatsAppUrl({ service: post.title })}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 rounded-full bg-[#1F8A4C] px-5 py-2.5 text-sm font-bold text-white hover:bg-[#19723E]"
+          >
+            <MessageCircle className="h-4 w-4" />
+            <span>مشاوره در واتساپ</span>
+          </a>
+          <Link
+            to="/booking"
+            className="inline-flex items-center rounded-full bg-[#2A211C] px-5 py-2.5 text-sm font-bold text-[#FBF8F3] hover:bg-[#3F312A]"
+          >
+            رزرو نوبت آنلاین
+          </Link>
+        </div>
+      </div>
+    </article>
+  );
+}

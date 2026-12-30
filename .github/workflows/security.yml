@@ -1,0 +1,56 @@
+name: Security — Weekly CVE/CVSS Scan & Dependency Audit
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  schedule:
+    # Weekly Monday 06:00 UTC (ensures vulnerabilities are caught well within the 90-day patch SLA)
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  security-events: write
+
+jobs:
+  audit-dependencies:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Audit production runtime dependencies (CVSS High/Critical gate)
+        run: npm audit --omit=dev --audit-level=high
+
+      - name: Generate full vulnerability report (non-blocking summary for dev deps)
+        run: npm audit --json > audit-report.json || true
+
+      - name: Upload audit report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: npm-audit-report
+          path: audit-report.json
+          retention-days: 30
+
+  dependency-review:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Dependency Review (block High/Critical CVEs in PRs)
+        uses: actions/dependency-review-action@v4
+        with:
+          fail-on-severity: high
