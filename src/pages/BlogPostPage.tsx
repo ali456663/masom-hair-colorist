@@ -183,14 +183,14 @@ export function BlogPostPage() {
             href={buildWhatsAppUrl({ service: post.title })}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full bg-[#1F8A4C] px-5 py-2.5 text-sm font-bold text-white hover:bg-[#19723E]"
+            className="btn-rose-pill inline-flex items-center gap-2 px-5 py-2.5 text-sm font-bold"
           >
             <MessageCircle className="h-4 w-4" />
             <span>مشاوره در واتساپ</span>
           </a>
           <Link
             to="/booking"
-            className="inline-flex items-center rounded-full bg-[#2A211C] px-5 py-2.5 text-sm font-bold text-[#FBF8F3] hover:bg-[#3F312A]"
+            className="btn-blush-pill inline-flex items-center px-5 py-2.5 text-sm font-bold"
           >
             رزرو نوبت آنلاین
           </Link>

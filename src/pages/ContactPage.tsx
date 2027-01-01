@@ -70,7 +70,7 @@ export function ContactPage() {
                 href={buildWhatsAppUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 rounded-2xl bg-[#1F8A4C] px-4 py-3 text-sm font-bold text-white transition hover:bg-[#19723E]"
+                className="btn-rose-pill inline-flex items-center justify-center gap-2 px-4 py-3 text-sm font-bold"
               >
                 <MessageCircle className="h-4 w-4" />
                 <span>پیام در واتساپ</span>
@@ -79,9 +79,9 @@ export function ContactPage() {
                 href={siteConfig.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 rounded-2xl border border-[#E7DCCE] bg-[#FBF8F3] px-4 py-3 text-sm font-bold text-[#2A211C] transition hover:bg-[#F3ECE1]"
+                className="btn-blush-pill inline-flex items-center justify-center gap-2 px-4 py-3 text-sm font-bold"
               >
-                <Instagram className="h-4 w-4 text-[#9A7142]" />
+                <Instagram className="h-4 w-4 text-[#C93B86]" />
                 <span>اینستاگرام</span>
               </a>
             </div>
@@ -107,9 +107,9 @@ export function ContactPage() {
               href={siteConfig.googleMapsDirectUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-full bg-[#2A211C] px-4 py-2 text-xs font-bold text-[#FBF8F3] hover:bg-[#3F312A]"
+              className="btn-rose-pill inline-flex items-center gap-1.5 px-4 py-2 text-xs font-bold"
             >
-              <Navigation className="h-3.5 w-3.5 text-[#D4AF7A]" />
+              <Navigation className="h-3.5 w-3.5 text-white" />
               <span>باز کردن در گوگل مپ</span>
             </a>
           </div>

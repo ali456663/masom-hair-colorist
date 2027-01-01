@@ -82,26 +82,26 @@ export function HomePage() {
                 href={buildWhatsAppUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2.5 rounded-full bg-[#2A211C] px-7 py-3.5 text-sm font-bold text-[#FBF8F3] shadow-lg shadow-[#2A211C]/15 transition hover:-translate-y-0.5 hover:bg-[#3F312A] sm:text-base"
+                className="btn-rose-pill inline-flex items-center justify-center gap-2.5 px-7 py-3.5 text-sm font-bold sm:text-base"
               >
-                <MessageCircle className="h-5 w-5 text-[#D4AF7A]" />
+                <MessageCircle className="h-5 w-5 text-white" />
                 <span>رزرو نوبت از طریق واتساپ</span>
               </a>
 
               <a
                 href={buildPhoneUrl()}
-                className="inline-flex items-center justify-center gap-2 rounded-full border border-[#C69C6D] bg-white/90 px-6 py-3.5 text-sm font-bold text-[#2A211C] transition hover:bg-[#F3ECE1] sm:text-base"
+                className="btn-blush-pill inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-bold sm:text-base"
               >
-                <Phone className="h-4 w-4 text-[#9A7142]" />
+                <Phone className="h-4 w-4 text-[#C93B86]" />
                 <span>تماس تلفنی</span>
               </a>
 
               <Link
                 to="/services"
-                className="inline-flex items-center gap-1.5 px-3 py-2 text-sm font-semibold text-[#7A5935] transition hover:text-[#2A211C]"
+                className="btn-blush-pill inline-flex items-center gap-1.5 px-5 py-3 text-xs font-bold sm:text-sm"
               >
                 <span>مشاهده لیست کامل خدمات</span>
-                <ArrowLeft className="h-4 w-4" />
+                <ArrowLeft className="h-4 w-4 text-[#C93B86]" />
               </Link>
             </div>
 
@@ -315,7 +315,7 @@ export function HomePage() {
               </div>
               <Link
                 to="/booking"
-                className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#D4AF7A] px-4 py-3 text-sm font-bold text-[#2A211C] transition hover:bg-[#DFC092]"
+                className="btn-rose-pill mt-6 inline-flex w-full items-center justify-center gap-2 px-5 py-3 text-sm font-bold"
               >
                 <span>درخواست مشاوره و رزرو نوبت</span>
               </Link>
@@ -406,7 +406,7 @@ export function HomePage() {
                 href={buildWhatsAppUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2.5 rounded-2xl bg-[#25D366] px-6 py-4 text-base font-bold text-[#14281D] shadow-lg transition hover:bg-[#31DF72]"
+                className="btn-rose-pill inline-flex items-center justify-center gap-2.5 px-6 py-4 text-base font-bold"
               >
                 <MessageCircle className="h-5 w-5" />
                 <span>رزرو نوبت از طریق واتساپ</span>
@@ -414,14 +414,14 @@ export function HomePage() {
               <div className="grid grid-cols-2 gap-3">
                 <a
                   href={buildPhoneUrl()}
-                  className="inline-flex items-center justify-center gap-2 rounded-2xl border border-white/20 bg-white/10 px-4 py-3 text-sm font-semibold text-white transition hover:bg-white/20"
+                  className="btn-rose-dark-pill inline-flex items-center justify-center gap-2 px-4 py-3 text-sm font-bold"
                 >
-                  <Phone className="h-4 w-4 text-[#D4AF7A]" />
+                  <Phone className="h-4 w-4 text-[#F6A8D0]" />
                   <span>تماس تلفنی</span>
                 </a>
                 <Link
                   to="/booking"
-                  className="inline-flex items-center justify-center gap-2 rounded-2xl border border-[#D4AF7A]/50 bg-transparent px-4 py-3 text-sm font-semibold text-[#D4AF7A] transition hover:bg-[#D4AF7A]/10"
+                  className="btn-blush-pill inline-flex items-center justify-center gap-2 px-4 py-3 text-sm font-bold"
                 >
                   <span>فرم آنلاین رزرو</span>
                 </Link>

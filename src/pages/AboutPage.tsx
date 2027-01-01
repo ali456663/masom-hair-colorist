@@ -35,14 +35,14 @@ export function AboutPage() {
               href={buildWhatsAppUrl()}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full bg-[#2A211C] px-6 py-3 text-sm font-bold text-[#FBF8F3] hover:bg-[#3F312A]"
+              className="btn-rose-pill inline-flex items-center gap-2 px-6 py-3 text-sm font-bold"
             >
-              <MessageCircle className="h-4 w-4 text-[#D4AF7A]" />
+              <MessageCircle className="h-4 w-4 text-white" />
               <span>مشاوره در واتساپ</span>
             </a>
             <Link
               to="/services"
-              className="inline-flex items-center rounded-full border border-[#D4AF7A] bg-white px-6 py-3 text-sm font-bold text-[#2A211C] hover:bg-[#F3ECE1]"
+              className="btn-blush-pill inline-flex items-center px-6 py-3 text-sm font-bold"
             >
               مشاهده خدمات
             </Link>

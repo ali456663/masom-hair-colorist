@@ -47,16 +47,14 @@ export function GalleryPage() {
       </div>
 
       {/* Category Filter */}
-      <div className="mt-8 flex flex-wrap gap-2">
+      <div className="mt-8 flex flex-wrap gap-2.5">
         {categories.map((cat) => (
           <button
             key={cat}
             type="button"
             onClick={() => setSelected(cat)}
-            className={`rounded-full px-4 py-2 text-xs font-bold transition sm:text-sm ${
-              selected === cat
-                ? 'bg-[#2A211C] text-[#FBF8F3]'
-                : 'border border-[#E7DCCE] bg-white text-[#594A42] hover:bg-[#F3ECE1]'
+            className={`px-5 py-2.5 text-xs font-bold sm:text-sm ${
+              selected === cat ? 'btn-rose-pill' : 'btn-blush-pill'
             }`}
           >
             {cat}
@@ -110,14 +108,14 @@ export function GalleryPage() {
                   href={buildWhatsAppUrl({ service: item.title })}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-xl bg-[#2A211C] px-4 py-2.5 text-xs font-bold text-[#FBF8F3] transition hover:bg-[#3F312A]"
+                  className="btn-rose-pill inline-flex items-center gap-1.5 px-4 py-2.5 text-xs font-bold"
                 >
-                  <MessageCircle className="h-4 w-4 text-[#D4AF7A]" />
+                  <MessageCircle className="h-4 w-4 text-white" />
                   <span>درخواست مدل مشابه در واتساپ</span>
                 </a>
                 <Link
                   to={`/booking?service=${encodeURIComponent(item.title)}`}
-                  className="inline-flex items-center rounded-xl border border-[#E7DCCE] px-4 py-2.5 text-xs font-bold text-[#2A211C] hover:bg-[#F3ECE1]"
+                  className="btn-blush-pill inline-flex items-center px-4 py-2.5 text-xs font-bold"
                 >
                   رزرو نوبت
                 </Link>

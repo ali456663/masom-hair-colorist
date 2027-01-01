@@ -68,14 +68,14 @@ export function FaqPage() {
             href={buildWhatsAppUrl()}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-3 text-sm font-bold text-[#14281D] hover:bg-[#31DF72]"
+            className="btn-rose-pill inline-flex items-center gap-2 px-5 py-3 text-sm font-bold"
           >
             <MessageCircle className="h-4 w-4" />
             <span>پرسش در واتساپ</span>
           </a>
           <Link
             to="/booking"
-            className="inline-flex items-center rounded-full border border-white/25 px-5 py-3 text-sm font-bold text-white hover:bg-white/10"
+            className="btn-rose-dark-pill inline-flex items-center px-5 py-3 text-sm font-bold"
           >
             رزرو نوبت
           </Link>

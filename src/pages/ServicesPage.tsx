@@ -59,7 +59,7 @@ export function ServicesPage() {
         </div>
         <Link
           to="/booking"
-          className="inline-flex shrink-0 items-center justify-center rounded-xl bg-[#2A211C] px-4 py-2.5 text-xs font-bold text-[#FBF8F3] transition hover:bg-[#3F312A]"
+          className="btn-rose-pill inline-flex shrink-0 items-center justify-center px-5 py-2.5 text-xs font-bold"
         >
           درخواست مشاوره پیش از رنگ
         </Link>
@@ -67,14 +67,12 @@ export function ServicesPage() {
 
       {/* Filter & Search Bar */}
       <div className="mt-8 flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
-        <div className="flex flex-wrap gap-2" role="tablist" aria-label="فیلتر دسته‌بندی خدمات">
+        <div className="flex flex-wrap gap-2.5" role="tablist" aria-label="فیلتر دسته‌بندی خدمات">
           <button
             type="button"
             onClick={() => setActiveCategory('all')}
-            className={`rounded-full px-4 py-2 text-xs font-bold transition sm:text-sm ${
-              activeCategory === 'all'
-                ? 'bg-[#2A211C] text-[#FBF8F3]'
-                : 'border border-[#E7DCCE] bg-white text-[#594A42] hover:bg-[#F3ECE1]'
+            className={`px-5 py-2.5 text-xs font-bold sm:text-sm ${
+              activeCategory === 'all' ? 'btn-rose-pill' : 'btn-blush-pill'
             }`}
           >
             همه خدمات (۴۱ تکنیک)
@@ -84,10 +82,8 @@ export function ServicesPage() {
               key={cat.id}
               type="button"
               onClick={() => setActiveCategory(cat.id)}
-              className={`rounded-full px-4 py-2 text-xs font-bold transition sm:text-sm ${
-                activeCategory === cat.id
-                  ? 'bg-[#2A211C] text-[#FBF8F3]'
-                  : 'border border-[#E7DCCE] bg-white text-[#594A42] hover:bg-[#F3ECE1]'
+              className={`px-5 py-2.5 text-xs font-bold sm:text-sm ${
+                activeCategory === cat.id ? 'btn-rose-pill' : 'btn-blush-pill'
               }`}
             >
               {cat.title}
@@ -148,9 +144,9 @@ export function ServicesPage() {
                   href={buildWhatsAppUrl({ service: cat.title })}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-[#F3ECE1] px-4 py-2 text-xs font-bold text-[#2A211C] transition hover:bg-[#2A211C] hover:text-white"
+                  className="btn-blush-pill inline-flex shrink-0 items-center justify-center gap-2 px-4 py-2 text-xs font-bold"
                 >
-                  <MessageCircle className="h-4 w-4 text-[#9A7142]" />
+                  <MessageCircle className="h-4 w-4 text-[#C93B86]" />
                   <span>مشاوره {cat.title} در واتساپ</span>
                 </a>
               </div>

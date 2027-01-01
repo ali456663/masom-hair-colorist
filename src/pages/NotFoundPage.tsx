@@ -15,7 +15,7 @@ export function NotFoundPage() {
       </p>
       <Link
         to="/"
-        className="mt-6 inline-flex items-center justify-center rounded-full bg-[#2A211C] px-6 py-3 text-sm font-bold text-[#FBF8F3] hover:bg-[#3F312A]"
+        className="btn-rose-pill mt-6 inline-flex items-center justify-center px-6 py-3 text-sm font-bold"
       >
         بازگشت به صفحه اصلی
       </Link>

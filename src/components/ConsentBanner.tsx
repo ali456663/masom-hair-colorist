@@ -46,14 +46,14 @@ export function ConsentBanner() {
           <button
             type="button"
             onClick={() => handleChoice('essential')}
-            className="rounded-xl border border-white/25 px-3 py-2 text-xs font-semibold text-[#E3D8CC] transition hover:bg-white/10"
+            className="btn-rose-dark-pill px-3.5 py-2 text-xs font-semibold"
           >
             فقط ضروری
           </button>
           <button
             type="button"
             onClick={() => handleChoice('accepted')}
-            className="rounded-xl bg-[#D4AF7A] px-4 py-2 text-xs font-bold text-[#2A211C] transition hover:bg-[#DFC092]"
+            className="btn-rose-pill px-4 py-2 text-xs font-bold"
           >
             پذیرش
           </button>

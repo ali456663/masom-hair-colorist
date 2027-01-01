@@ -11,16 +11,16 @@ export function FloatingActions() {
             href={buildWhatsAppUrl()}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#1F8A4C] px-4 py-3 text-sm font-bold text-white shadow-sm transition active:scale-[0.98]"
+            className="btn-rose-pill inline-flex items-center justify-center gap-2 px-4 py-3 text-sm font-bold"
           >
             <MessageCircle className="h-4 w-4" />
             <span>رزرو واتساپ</span>
           </a>
           <a
             href={buildPhoneUrl()}
-            className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#2A211C] px-4 py-3 text-sm font-bold text-[#FBF8F3] shadow-sm transition active:scale-[0.98]"
+            className="btn-blush-pill inline-flex items-center justify-center gap-2 px-4 py-3 text-sm font-bold"
           >
-            <Phone className="h-4 w-4 text-[#D4AF7A]" />
+            <Phone className="h-4 w-4 text-[#C93B86]" />
             <span>تماس تلفنی</span>
           </a>
         </div>
@@ -32,7 +32,7 @@ export function FloatingActions() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="رزرو نوبت در واتساپ"
-        className="fixed bottom-4 left-4 z-50 hidden items-center gap-2 rounded-full bg-[#1F8A4C] px-4 py-2.5 text-xs font-bold text-white shadow-lg transition hover:-translate-y-0.5 hover:bg-[#19723E] md:inline-flex"
+        className="btn-rose-pill fixed bottom-4 left-4 z-50 hidden items-center gap-2 px-4 py-2.5 text-xs font-bold md:inline-flex"
       >
         <MessageCircle className="h-4 w-4" />
         <span>رزرو در واتساپ</span>

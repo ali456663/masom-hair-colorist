@@ -98,7 +98,7 @@ export function PoliciesPage() {
           </span>
           <Link
             to="/booking"
-            className="rounded-full bg-[#2A211C] px-5 py-2.5 text-xs font-bold text-[#FBF8F3] hover:bg-[#3F312A]"
+            className="btn-rose-pill px-5 py-2.5 text-xs font-bold"
           >
             ادامه به صفحه رزرو نوبت
           </Link>

@@ -79,16 +79,16 @@ export function BookingPage() {
             href={whatsappHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-2.5 rounded-2xl bg-[#1F8A4C] px-7 py-4 text-base font-bold text-white shadow-lg transition hover:bg-[#19723E]"
+            className="btn-rose-pill inline-flex items-center justify-center gap-2.5 px-7 py-4 text-base font-bold"
           >
             <MessageCircle className="h-5 w-5" />
             <span>دکمه بزرگ رزرو در واتساپ</span>
           </a>
           <a
             href={buildPhoneUrl()}
-            className="inline-flex items-center justify-center gap-2 rounded-2xl bg-[#2A211C] px-6 py-4 text-base font-bold text-[#FBF8F3] shadow-sm transition hover:bg-[#3F312A]"
+            className="btn-blush-pill inline-flex items-center justify-center gap-2 px-6 py-4 text-base font-bold"
           >
-            <Phone className="h-5 w-5 text-[#D4AF7A]" />
+            <Phone className="h-5 w-5 text-[#C93B86]" />
             <span>تماس تلفنی</span>
           </a>
         </div>
@@ -217,7 +217,7 @@ export function BookingPage() {
 
             <button
               type="submit"
-              className="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-[#1F8A4C] px-6 py-4 text-base font-bold text-white shadow-md transition hover:bg-[#19723E]"
+              className="btn-rose-pill inline-flex w-full items-center justify-center gap-2 px-6 py-4 text-base font-bold"
             >
               <Send className="h-5 w-5" />
               <span>ارسال درخواست نوبت در واتساپ</span>

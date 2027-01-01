@@ -76,7 +76,7 @@ export function PricingPage() {
               })}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-[#25D366] px-5 py-3.5 text-sm font-bold text-[#14281D] transition hover:bg-[#31DF72]"
+              className="btn-rose-pill inline-flex w-full items-center justify-center gap-2 px-5 py-3.5 text-sm font-bold"
             >
               <MessageCircle className="h-4 w-4" />
               <span>استعلام در واتساپ</span>
@@ -86,9 +86,9 @@ export function PricingPage() {
               href={siteConfig.instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex w-full items-center justify-center gap-2 rounded-2xl border border-white/20 bg-white/10 px-5 py-3.5 text-sm font-bold text-white transition hover:bg-white/20"
+              className="btn-rose-dark-pill inline-flex w-full items-center justify-center gap-2 px-5 py-3.5 text-sm font-bold"
             >
-              <Instagram className="h-4 w-4 text-[#D4AF7A]" />
+              <Instagram className="h-4 w-4 text-[#F6A8D0]" />
               <span>
                 پیام در اینستاگرام (<bdi dir="ltr">{siteConfig.instagramHandle}</bdi>)
               </span>
@@ -104,7 +104,7 @@ export function PricingPage() {
         </p>
         <Link
           to="/booking"
-          className="inline-flex items-center justify-center rounded-full bg-[#2A211C] px-6 py-3 text-sm font-bold text-[#FBF8F3] hover:bg-[#3F312A]"
+          className="btn-rose-pill inline-flex items-center justify-center px-6 py-3 text-sm font-bold"
         >
           ورود به صفحه رزرو نوبت
         </Link>
