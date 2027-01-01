@@ -6,8 +6,8 @@ import { usePageMeta } from '../hooks/usePageMeta';
 
 export function AboutPage() {
   usePageMeta(
-    'درباره ماسوم هیر کالریست',
-    'آشنایی با فلسفه کاری ماسوم هیر کالریست؛ تخصص رنگ و لایت با اولویت سلامت و زیبایی مو در دماوند و ابسرد.',
+    'درباره من | MASOM HAIR COLORIST',
+    'آشنایی با فلسفه کاری MASOM HAIR COLORIST؛ تخصص رنگ و لایت با اولویت سلامت و زیبایی مو در دماوند و ابسرد.',
   );
 
   return (
@@ -16,7 +16,7 @@ export function AboutPage() {
         <div className="space-y-5 lg:col-span-7">
           <p className="text-xs font-bold text-[#9A7142]">درباره ما</p>
           <h1 className="text-3xl font-extrabold text-[#2A211C] sm:text-4xl">
-            درباره {siteConfig.brandNameFa}
+            درباره <span className="font-brand tracking-wider" dir="ltr">{siteConfig.brandName}</span>
           </h1>
           <p className="text-lg font-semibold text-[#7A5935]">
             «{siteConfig.slogan}»
@@ -25,7 +25,7 @@ export function AboutPage() {
             {siteConfig.heroIntro}
           </p>
           <p className="text-sm leading-8 text-[#594A42]">
-            در ماسوم هیر کالریست، هر مو به‌صورت اختصاصی بررسی می‌شود. ما به جای نسخه‌های تکراری،
+            در MASOM HAIR COLORIST، هر مو به‌صورت اختصاصی بررسی می‌شود. ما به جای نسخه‌های تکراری،
             فرمول رنگ و تکنیک لایت را متناسب با ساختار مو، رنگ چشم و تناژ پوست شما طراحی می‌کنیم تا
             در نهایت موهایی درخشان، لطیف و سالم داشته باشید.
           </p>

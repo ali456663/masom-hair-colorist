@@ -6,7 +6,7 @@ import { usePageMeta } from '../hooks/usePageMeta';
 export function ContactPage() {
   usePageMeta(
     'تماس و آدرس در دماوند و ابسرد',
-    'شماره تماس، واتساپ، ساعات کاری و نقشه گوگل ماسوم هیر کالریست در دماوند و ابسرد.',
+    'شماره تماس، واتساپ، ساعات کاری و نقشه گوگل MASOM HAIR COLORIST در دماوند و ابسرد.',
   );
 
   return (
@@ -14,7 +14,7 @@ export function ContactPage() {
       <div className="max-w-3xl space-y-3">
         <p className="text-xs font-bold text-[#9A7142]">راه‌های ارتباطی و موقعیت مکانی</p>
         <h1 className="text-3xl font-extrabold text-[#2A211C] sm:text-4xl">
-          تماس و آدرس {siteConfig.brandNameFa}
+          تماس و آدرس <span className="font-brand tracking-wider" dir="ltr">{siteConfig.brandName}</span>
         </h1>
         <p className="text-base leading-8 text-[#594A42]">
           برای مشاوره تخصصی رنگ و لایت، هماهنگی نوبت و دریافت لوکیشن دقیق در {siteConfig.locationShort}
@@ -114,7 +114,7 @@ export function ContactPage() {
             </a>
           </div>
           <iframe
-            title="نقشه گوگل ماسوم هیر کالریست در دماوند و ابسرد"
+            title="نقشه گوگل MASOM HAIR COLORIST در دماوند و ابسرد"
             src={siteConfig.googleMapsEmbedUrl}
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"

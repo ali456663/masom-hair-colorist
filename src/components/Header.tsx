@@ -11,7 +11,7 @@ const navLinks = [
   { to: '/gallery', label: 'گالری قبل و بعد' },
   { to: '/pricing', label: 'تعرفه و تخفیف‌ها' },
   { to: '/booking', label: 'رزرو نوبت' },
-  { to: '/about', label: 'درباره ماسوم' },
+  { to: '/about', label: 'درباره من' },
   { to: '/faq', label: 'سوالات متداول' },
   { to: '/blog', label: 'وبلاگ' },
   { to: '/contact', label: 'تماس و آدرس' },
@@ -43,12 +43,12 @@ export function Header() {
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6 lg:px-8">
         <Link to="/" className="flex items-center gap-3" onClick={() => setMobileOpen(false)}>
           <BrandLogo variant="light" size="md" />
-          <div className="flex flex-col">
-            <span className="text-lg font-bold tracking-tight text-[#2A211C] sm:text-xl">
-              {siteConfig.brandNameFa}
+          <div className="flex flex-col" dir="ltr">
+            <span className="font-brand text-xl font-bold leading-none tracking-[0.14em] text-[#2A211C] sm:text-2xl">
+              {siteConfig.brandNameShort}
             </span>
-            <span className="font-brand text-xs font-semibold tracking-[0.14em] text-[#9A7142] uppercase" dir="ltr">
-              {siteConfig.brandNameEn}
+            <span className="font-brand mt-0.5 text-[10px] font-semibold tracking-[0.26em] text-[#9A7142] uppercase">
+              {siteConfig.brandTaglineEn}
             </span>
           </div>
         </Link>

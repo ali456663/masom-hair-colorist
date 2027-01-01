@@ -21,7 +21,7 @@ import { usePageMeta } from '../hooks/usePageMeta';
 export function BookingPage() {
   usePageMeta(
     'رزرو نوبت رنگ و لایت در دماوند و ابسرد',
-    'رزرو آنلاین و سریع نوبت رنگ مو، لایت، بالیاژ و امبره از طریق واتساپ یا تماس تلفنی در ماسوم هیر کالریست دماوند و ابسرد.',
+    'رزرو آنلاین و سریع نوبت رنگ مو، لایت، بالیاژ و امبره از طریق واتساپ یا تماس تلفنی در MASOM HAIR COLORIST دماوند و ابسرد.',
   );
 
   const [searchParams] = useSearchParams();
@@ -66,7 +66,7 @@ export function BookingPage() {
         <div className="max-w-2xl space-y-3">
           <p className="text-xs font-bold text-[#9A7142]">رزرو سریع و مستقیم</p>
           <h1 className="text-3xl font-extrabold text-[#2A211C] sm:text-4xl">
-            رزرو نوبت در ماسوم هیر کالریست
+            رزرو نوبت در <span className="font-brand tracking-wider" dir="ltr">{siteConfig.brandName}</span>
           </h1>
           <p className="text-base leading-8 text-[#594A42]">
             برای رزرو وقت و نوبت، می‌توانید مستقیماً در واتساپ پیام بدهید، تماس بگیرید یا فرم زیر را پر
@@ -309,7 +309,7 @@ export function BookingPage() {
               </a>
             </div>
             <iframe
-              title="نقشه ماسوم هیر کالریست در دماوند و ابسرد"
+              title="نقشه MASOM HAIR COLORIST در دماوند و ابسرد"
               src={siteConfig.googleMapsEmbedUrl}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

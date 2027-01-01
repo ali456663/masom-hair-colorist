@@ -5,15 +5,14 @@ interface BrandLogoProps {
 }
 
 const sizeClasses = {
-  sm: 'h-9 w-9',
-  md: 'h-11 w-11',
-  lg: 'h-14 w-14',
+  sm: 'h-10 w-10',
+  md: 'h-12 w-12',
+  lg: 'h-16 w-16',
 };
 
 /**
- * Bespoke Masom Hair Colorist emblem:
- * Flowing golden hair-ribbon waves forming a refined "M" monogram
- * with a dimensional color-shine star accent.
+ * Luxury golden emblem for MASOM HAIR COLORIST:
+ * Flowing golden wavy hair & woman's profile silhouette topped with a royal crown.
  */
 export function BrandLogo({
   variant = 'light',
@@ -24,71 +23,83 @@ export function BrandLogo({
 
   return (
     <svg
-      viewBox="0 0 64 64"
+      viewBox="0 0 80 80"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       aria-hidden="true"
       className={`${sizeClasses[size]} shrink-0 ${className}`}
     >
       <defs>
-        <linearGradient id={`masom-gold-${variant}`} x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#E6C792" />
-          <stop offset="50%" stopColor="#C89B5B" />
-          <stop offset="100%" stopColor="#9A6E38" />
+        <linearGradient id={`masom-crown-gold-${variant}`} x1="12" y1="8" x2="70" y2="72" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#F5E1B8" />
+          <stop offset="45%" stopColor="#D4AF7A" />
+          <stop offset="100%" stopColor="#9C713B" />
         </linearGradient>
-        <linearGradient id={`masom-strand-${variant}`} x1="14" y1="46" x2="50" y2="18" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#F2D9AA" />
-          <stop offset="55%" stopColor="#D4AF7A" />
-          <stop offset="100%" stopColor="#B68B56" />
+        <linearGradient id={`masom-wave-gold-${variant}`} x1="14" y1="26" x2="72" y2="58" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#F7E5C0" />
+          <stop offset="55%" stopColor="#CFA466" />
+          <stop offset="100%" stopColor="#996D36" />
         </linearGradient>
       </defs>
 
-      {/* Medallion base */}
+      {/* Luxury dark medallion */}
       <rect
         x="2"
         y="2"
-        width="60"
-        height="60"
-        rx="18"
-        fill={isDark ? '#382C26' : '#2A211C'}
-        stroke={`url(#masom-gold-${variant})`}
-        strokeWidth="1.75"
+        width="76"
+        height="76"
+        rx="22"
+        fill={isDark ? '#382C26' : '#241C17'}
+        stroke={`url(#masom-crown-gold-${variant})`}
+        strokeWidth="1.8"
       />
 
-      {/* Subtle inner halo ring */}
-      <rect
-        x="6.5"
-        y="6.5"
-        width="51"
-        height="51"
-        rx="14"
-        stroke="#D4AF7A"
-        strokeOpacity="0.22"
-        strokeWidth="1"
-      />
-
-      {/* Flowing hair-wave "M" monogram */}
+      {/* Royal Crown */}
       <path
-        d="M16 45C16.5 32 19.5 21 23 19.5C26 18.2 28.8 29 32 34.5C35.2 29 38 18.2 41 19.5C44.5 21 47.5 32 48 45"
-        stroke={`url(#masom-strand-${variant})`}
-        strokeWidth="3.2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
+        d="M35 20.5L32.8 14L38.2 17.2L41.5 11.2L44.8 17.2L50.2 14L48 20.5H35Z"
+        fill={`url(#masom-crown-gold-${variant})`}
+      />
+      <circle cx="32.5" cy="12.8" r="1.2" fill="#F5E1B8" />
+      <circle cx="41.5" cy="9.8" r="1.4" fill="#F5E1B8" />
+      <circle cx="50.5" cy="12.8" r="1.2" fill="#F5E1B8" />
+
+      {/* Elegant Woman Profile Silhouette (facing right) */}
+      <path
+        d="M44.5 23.5C47.5 25 49.5 28 49.5 31.8C49.5 33.4 49 34.8 49.8 36C50.4 36.9 51.3 37.6 51.1 38.5C50.9 39.2 49.9 39.6 49.7 40.3C49.5 41.1 50.3 41.6 50.1 42.3C49.9 43 49.1 43.3 49.1 44.1C49.1 45.4 48.2 46.8 46.6 47.4C44.9 48 43.4 48.8 42.8 51.2C42.2 53.5 43.6 56.8 45.8 59.5C42.5 59.8 38.2 58.6 35.5 56C33.4 53.9 32.8 50.4 33.8 46.8C35.2 41.8 37.5 36.5 37.8 31.5C38 27.6 40.8 23.5 44.5 23.5Z"
+        fill={`url(#masom-crown-gold-${variant})`}
       />
 
-      {/* Silky secondary highlight strand sweeping under the M */}
+      {/* Flowing Wavy Hair Strands sweeping left and right */}
       <path
-        d="M18.5 46.5C23.5 40.5 28 38.5 32 41.5C36 44.5 41.5 43.5 46.5 37.5"
-        stroke="#F5DFB6"
-        strokeOpacity="0.75"
-        strokeWidth="1.6"
+        d="M43 22.8C34.5 22.2 26.5 27.5 23 35.5C20 42.5 21.8 51.8 28.5 57.5C24.5 51.5 24.8 43.5 28.5 37.5C31.5 32.6 36.8 28.5 42.2 27.5"
+        fill={`url(#masom-wave-gold-${variant})`}
+      />
+      <path
+        d="M39.5 26C31.5 28.5 25.8 35.8 25.5 44.2C25.2 51.5 29.8 58 37 61.5C32.2 56.8 30.2 50.5 31.2 44.2C32.2 38 35.5 33.2 40.2 30.5"
+        stroke={`url(#masom-wave-gold-${variant})`}
+        strokeWidth="2.4"
         strokeLinecap="round"
       />
-
-      {/* Dimensional color shine sparkle (top center-right) */}
       <path
-        d="M32 11.5L33.2 14.8L36.5 16L33.2 17.2L32 20.5L30.8 17.2L27.5 16L30.8 14.8L32 11.5Z"
-        fill="#F2D9AA"
+        d="M21 53C15.5 47 14.5 37.5 18.8 30.5C22.4 24.6 29.2 21.2 36.2 21.2"
+        stroke="#F5E1B8"
+        strokeOpacity="0.85"
+        strokeWidth="1.9"
+        strokeLinecap="round"
+      />
+      {/* Sweeping golden hair ribbon flourish across the bottom-right */}
+      <path
+        d="M45 58.5C51.5 56.2 57.5 51.5 64 49.5C67 48.6 69.5 49 71 50.2"
+        stroke={`url(#masom-wave-gold-${variant})`}
+        strokeWidth="2.4"
+        strokeLinecap="round"
+      />
+      <path
+        d="M48 61.5C54.5 59.5 60.5 55.2 66.8 54"
+        stroke="#F5E1B8"
+        strokeOpacity="0.7"
+        strokeWidth="1.5"
+        strokeLinecap="round"
       />
     </svg>
   );

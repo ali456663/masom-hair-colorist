@@ -63,11 +63,10 @@ export function HomePage() {
             </div>
 
             <div className="space-y-3">
-              <p className="font-brand text-sm font-semibold tracking-[0.2em] text-[#9A7142] uppercase" dir="ltr">
-                {siteConfig.brandNameEn}
-              </p>
               <h1 className="text-3xl font-extrabold leading-tight text-[#2A211C] sm:text-5xl sm:leading-[1.25]">
-                {siteConfig.brandNameFa}
+                <span className="font-brand block tracking-[0.1em] text-[#2A211C]" dir="ltr">
+                  {siteConfig.brandName}
+                </span>
                 <span className="mt-2 block text-xl font-semibold text-[#7A5935] sm:text-2xl">
                   «{siteConfig.slogan}»
                 </span>
@@ -142,7 +141,7 @@ export function HomePage() {
       {/* Trust Pillars */}
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="mb-10 max-w-2xl">
-          <p className="text-xs font-bold tracking-wider text-[#9A7142]">چرا ماسوم هیر کالریست؟</p>
+          <p className="text-xs font-bold tracking-wider text-[#9A7142]">چرا MASOM HAIR COLORIST؟</p>
           <h2 className="mt-2 text-2xl font-extrabold text-[#2A211C] sm:text-3xl">
             تجربه‌ای مطمئن برای رنگ و لایت تخصصی در دماوند و ابسرد
           </h2>

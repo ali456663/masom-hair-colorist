@@ -1,8 +1,9 @@
 export const siteConfig = {
-  brandNameFa: 'ماسوم هیر کالریست',
-  brandNameEn: 'Masom Hair Colorist',
-  fullTitle: 'Masom Hair Colorist | ماسوم هیر کالریست',
-  seoTitle: 'ماسوم هیر کالریست | رنگ و لایت تخصصی در دماوند و ابسرد',
+  brandName: 'MASOM HAIR COLORIST',
+  brandNameShort: 'MASOM',
+  brandTaglineEn: 'HAIR COLORIST',
+  fullTitle: 'MASOM HAIR COLORIST',
+  seoTitle: 'MASOM HAIR COLORIST | رنگ و لایت تخصصی در دماوند و ابسرد',
   slogan: 'رنگ و لایت تخصصی، با اولویت سلامت و زیبایی موی شما',
   heroSubtitle: 'رنگ و لایت تخصصی در دماوند، ابسرد',
   heroIntro:

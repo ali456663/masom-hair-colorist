@@ -54,9 +54,10 @@ describe('Services catalog completeness', () => {
 });
 
 describe('Pages and user flows', () => {
-  it('renders HomePage with brand identity, slogan, and Damavand/Absard location', () => {
+  it('renders HomePage with English-only brand identity, slogan, and Damavand/Absard location', () => {
     renderAt('/');
-    expect(screen.getAllByText(/ماسوم هیر کالریست/i).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/MASOM HAIR COLORIST/i).length).toBeGreaterThan(0);
+    expect(screen.queryByText(/ماسوم هیر کالریست/i)).not.toBeInTheDocument();
     expect(
       screen.getAllByText(/رنگ و لایت تخصصی، با اولویت سلامت و زیبایی موی شما/i).length,
     ).toBeGreaterThan(0);

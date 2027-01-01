@@ -8,7 +8,7 @@ import { usePageMeta } from '../hooks/usePageMeta';
 export function ServicesPage() {
   usePageMeta(
     'خدمات رنگ و لایت تخصصی در دماوند و ابسرد',
-    'لیست کامل خدمات رنگ مو، لایت و مش، بالیاژ، امبره، سامبره، رنگ‌های خاص و اصلاح رنگ در ماسوم هیر کالریست دماوند و ابسرد.',
+    'لیست کامل خدمات رنگ مو، لایت و مش، بالیاژ، امبره، سامبره، رنگ‌های خاص و اصلاح رنگ در MASOM HAIR COLORIST دماوند و ابسرد.',
   );
 
   const [activeCategory, setActiveCategory] = useState<string>('all');
@@ -34,7 +34,7 @@ export function ServicesPage() {
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
       {/* Header */}
       <div className="max-w-3xl space-y-4">
-        <p className="text-xs font-bold text-[#9A7142]">خدمات تخصصی ماسوم هیر کالریست</p>
+        <p className="text-xs font-bold text-[#9A7142]">خدمات تخصصی MASOM HAIR COLORIST</p>
         <h1 className="text-3xl font-extrabold text-[#2A211C] sm:text-4xl">
           خدمات رنگ و لایت، تکنیک‌های مدرن و اصلاح رنگ
         </h1>

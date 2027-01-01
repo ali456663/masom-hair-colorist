@@ -13,10 +13,12 @@ export function Footer() {
           <div className="space-y-4">
             <div className="flex items-center gap-3">
               <BrandLogo variant="dark" size="md" />
-              <div>
-                <h2 className="text-xl font-bold text-white">{siteConfig.brandNameFa}</h2>
-                <p className="font-brand text-sm tracking-[0.14em] text-[#D4AF7A] uppercase" dir="ltr">
-                  {siteConfig.brandNameEn}
+              <div dir="ltr">
+                <h2 className="font-brand text-2xl font-bold leading-none tracking-[0.14em] text-white">
+                  {siteConfig.brandNameShort}
+                </h2>
+                <p className="font-brand mt-1 text-xs tracking-[0.26em] text-[#D4AF7A] uppercase">
+                  {siteConfig.brandTaglineEn}
                 </p>
               </div>
             </div>
@@ -44,7 +46,7 @@ export function Footer() {
           <div>
             <h3 className="mb-4 text-sm font-bold text-[#D4AF7A]">راهنما و قوانین</h3>
             <ul className="space-y-2.5 text-sm text-[#D9CEC2]">
-              <li><Link to="/about" className="transition hover:text-white">درباره ماسوم</Link></li>
+              <li><Link to="/about" className="transition hover:text-white">درباره من</Link></li>
               <li><Link to="/policies" className="transition hover:text-white">قوانین رزرو، بیعانه و کنسلی</Link></li>
               <li><Link to="/faq" className="transition hover:text-white">سوالات متداول</Link></li>
               <li><Link to="/contact" className="transition hover:text-white">تماس و نقشه آدرس</Link></li>

@@ -38,7 +38,7 @@ export function buildWhatsAppMessage(params: BookingMessageParams = {}): string 
 export function buildWhatsAppUrl(params?: BookingMessageParams): string {
   const message = params
     ? buildWhatsAppMessage(params)
-    : 'سلام، برای مشاوره و رزرو نوبت رنگ و لایت در ماسوم هیر کالریست پیام می‌دهم.';
+    : 'سلام، برای مشاوره و رزرو نوبت رنگ و لایت در MASOM HAIR COLORIST پیام می‌دهم.';
   return `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(message)}`;
 }
 

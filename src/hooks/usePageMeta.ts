@@ -4,7 +4,7 @@ import { siteConfig } from '../config/siteConfig';
 export function usePageMeta(title?: string, description?: string) {
   useEffect(() => {
     document.title = title
-      ? `${title} | ${siteConfig.brandNameFa}`
+      ? `${title} | ${siteConfig.brandName}`
       : siteConfig.seoTitle;
 
     if (description) {

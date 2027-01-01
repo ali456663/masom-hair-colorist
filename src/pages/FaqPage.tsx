@@ -8,7 +8,7 @@ import { usePageMeta } from '../hooks/usePageMeta';
 export function FaqPage() {
   usePageMeta(
     'سوالات متداول رنگ و لایت مو',
-    'پاسخ به پرتکرارترین سوالات درباره رنگ مو، لایت، دکلره، بیعانه، رزرو نوبت و مراقبت پس از رنگ در ماسوم هیر کالریست دماوند و ابسرد.',
+    'پاسخ به پرتکرارترین سوالات درباره رنگ مو، لایت، دکلره، بیعانه، رزرو نوبت و مراقبت پس از رنگ در MASOM HAIR COLORIST دماوند و ابسرد.',
   );
 
   const [openIndex, setOpenIndex] = useState<number | null>(0);
