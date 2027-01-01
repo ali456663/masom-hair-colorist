@@ -9,12 +9,13 @@ import {
   Clock,
   ArrowLeft,
   CheckCircle2,
+  BookOpen,
+  Droplets,
 } from 'lucide-react';
 import { siteConfig } from '../config/siteConfig';
 import { serviceCategories, BLEACH_SAFETY_NOTE } from '../data/services';
 import { galleryItems } from '../data/gallery';
 import { buildPhoneUrl, buildWhatsAppUrl } from '../utils/whatsapp';
-import { BeforeAfterSlider } from '../components/BeforeAfterSlider';
 import { usePageMeta } from '../hooks/usePageMeta';
 
 const trustPillars = [
@@ -47,6 +48,8 @@ const trustPillars = [
 
 export function HomePage() {
   usePageMeta();
+
+  const realShowcase = galleryItems.filter((item) => item.mode === 'photo').slice(0, 4);
 
   return (
     <div>
@@ -118,16 +121,16 @@ export function HomePage() {
           <div className="lg:col-span-5">
             <div className="relative mx-auto max-w-md">
               <div className="absolute -inset-3 rounded-[2rem] bg-gradient-to-tr from-[#D4AF7A]/30 via-transparent to-[#C89F8B]/25 blur-xl" />
-              <div className="relative overflow-hidden rounded-[2rem] border border-[#E7DCCE] bg-[#EFE6DA] shadow-2xl">
+              <div className="relative overflow-hidden rounded-[2rem] border border-[#E7DCCE] bg-[#2A211C] shadow-2xl">
                 <img
-                  src="./images/hero-balayage.jpg"
-                  alt="بالیاژ و رنگ مو تخصصی در ماسوم هیر کالریست دماوند و ابسرد"
-                  className="aspect-[4/5] w-full object-cover"
+                  src="./images/masom-portrait.jpg"
+                  alt="معصومه هیر کالریست — متخصص رنگ و لایت مو در دماوند و ابسرد"
+                  className="aspect-[4/4] w-full object-cover object-top"
                 />
-                <div className="absolute inset-x-4 bottom-4 rounded-2xl border border-white/40 bg-[#2A211C]/80 p-4 text-[#FBF8F3] backdrop-blur-md">
-                  <p className="text-xs text-[#D4AF7A]">اولویت شماره یک</p>
-                  <p className="mt-0.5 text-sm font-semibold">
-                    زیبایی درخشان، بدون به خطر انداختن سلامت موی شما
+                <div className="absolute inset-x-4 bottom-4 rounded-2xl border border-[#D4AF7A]/40 bg-[#2A211C]/85 p-4 text-[#FBF8F3] backdrop-blur-md">
+                  <p className="text-xs font-bold text-[#D4AF7A]">معصومه | متخصص رنگ و لایت مو</p>
+                  <p className="mt-1 text-sm font-semibold">
+                    زیبایی موهای شما، هنر من است؛ سلامت موهای شما، اولویت من.
                   </p>
                 </div>
               </div>
@@ -161,6 +164,79 @@ export function HomePage() {
               </div>
             );
           })}
+        </div>
+      </section>
+
+      {/* Featured Education & Hair Health Spotlight */}
+      <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
+        <div className="grid gap-6 lg:grid-cols-2">
+          {/* Bleach Levels Guide Card */}
+          <div className="flex flex-col justify-between overflow-hidden rounded-3xl bg-[#2A211C] text-[#FBF8F3] shadow-xl">
+            <div className="p-6 sm:p-8">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-[#D4AF7A]/20 px-3.5 py-1 text-xs font-bold text-[#D4AF7A]">
+                <BookOpen className="h-3.5 w-3.5" />
+                آموزش جامع تخصصی
+              </span>
+              <h2 className="mt-4 text-2xl font-extrabold leading-9">
+                آموزش جامع شناخت پایه‌های دکلره مو از صفر تا صد
+              </h2>
+              <p className="mt-2.5 text-sm leading-7 text-[#D9CEC2]">
+                جدول کامل پایه‌های ۱ تا ۱۰، پیگمنت‌های زیرین، فرمول خنثی‌سازی زردی و نارنجی و ۶ اصل
+                ایمنی پیش از دکلره به قلم معصومه.
+              </p>
+              <div className="mt-5 overflow-hidden rounded-2xl border border-white/15 bg-white">
+                <img
+                  src="./images/bleach-levels-chart.jpg"
+                  alt="جدول پایه‌های دکلره مو از پایه ۱ تا ۱۰"
+                  loading="lazy"
+                  className="h-44 w-full object-contain p-2"
+                />
+              </div>
+            </div>
+            <div className="border-t border-white/10 px-6 py-4 sm:px-8">
+              <Link
+                to="/blog/bleach-levels-guide"
+                className="inline-flex items-center gap-2 text-sm font-bold text-[#D4AF7A] hover:text-white"
+              >
+                <span>مشاهده کامل آموزش و جدول پایه‌ها</span>
+                <ArrowLeft className="h-4 w-4" />
+              </Link>
+            </div>
+          </div>
+
+          {/* Post-Color Hair Care Card */}
+          <div className="flex flex-col justify-between overflow-hidden rounded-3xl border border-[#D4AF7A]/60 bg-[#F3ECE1] text-[#2A211C] shadow-xs">
+            <div className="p-6 sm:p-8">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-[#2A211C] px-3.5 py-1 text-xs font-bold text-[#D4AF7A]">
+                <Droplets className="h-3.5 w-3.5" />
+                بخش سلامت و مراقبت مو
+              </span>
+              <h2 className="mt-4 text-2xl font-extrabold leading-9">
+                رازهای مراقبت از مو بعد از رنگ و دکلره
+              </h2>
+              <p className="mt-2.5 text-sm leading-7 text-[#594A42]">
+                ۸ راهکار طلایی برای جلوگیری از خشکی، حفظ لطافت، درخشندگی و ماندگاری بیشتر رنگ مو پس
+                از دکلره و لایت.
+              </p>
+              <div className="mt-5 overflow-hidden rounded-2xl border border-[#E7DCCE]">
+                <img
+                  src="./images/hair-formulas-guide.jpg"
+                  alt="راهنمای مراقبت و فرمول رنگ مو"
+                  loading="lazy"
+                  className="h-44 w-full object-cover"
+                />
+              </div>
+            </div>
+            <div className="border-t border-[#E7DCCE] px-6 py-4 sm:px-8">
+              <Link
+                to="/blog/post-color-hair-care"
+                className="inline-flex items-center gap-2 text-sm font-bold text-[#8A6234] hover:text-[#2A211C]"
+              >
+                <span>مطالعه کامل ۸ اصل مراقبت از مو</span>
+                <ArrowLeft className="h-4 w-4" />
+              </Link>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -214,7 +290,7 @@ export function HomePage() {
                   </div>
                 </div>
 
-                <div className="mt-6 pt-4 border-t border-[#E7DCCE]/70">
+                <div className="mt-6 border-t border-[#E7DCCE]/70 pt-4">
                   <Link
                     to={`/services#${cat.id}`}
                     className="inline-flex items-center gap-1.5 text-xs font-bold text-[#8A6234] hover:text-[#2A211C]"
@@ -249,41 +325,49 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* Before & After Preview */}
+      {/* Real Portfolio Preview */}
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
             <p className="text-xs font-bold text-[#9A7142]">گالری قبل و بعد</p>
             <h2 className="mt-2 text-2xl font-extrabold text-[#2A211C] sm:text-3xl">
-              نمونه‌کارها را با اسلایدر مقایسه کنید
+              نمونه‌کارهای واقعی معصومه هیر کالریست
             </h2>
           </div>
           <Link
             to="/gallery"
             className="inline-flex items-center gap-1.5 text-sm font-bold text-[#8A6234] hover:text-[#2A211C]"
           >
-            <span>مشاهده کامل گالری</span>
+            <span>مشاهده کامل گالری و اسلایدر قبل/بعد</span>
             <ArrowLeft className="h-4 w-4" />
           </Link>
         </div>
 
-        <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {galleryItems.slice(0, 3).map((item) => (
-            <div
+        <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {realShowcase.map((item) => (
+            <Link
               key={item.id}
-              className="overflow-hidden rounded-2xl border border-[#E7DCCE] bg-white p-4 shadow-xs"
+              to="/gallery"
+              className="group overflow-hidden rounded-2xl border border-[#E7DCCE] bg-white p-3.5 shadow-xs transition hover:-translate-y-0.5 hover:border-[#D4AF7A]"
             >
-              <BeforeAfterSlider
-                beforeImage={item.beforeImage}
-                afterImage={item.afterImage}
-                title={item.title}
-              />
-              <div className="mt-4 space-y-1.5">
-                <span className="text-xs font-semibold text-[#9A7142]">{item.category}</span>
-                <h3 className="text-base font-bold text-[#2A211C]">{item.title}</h3>
-                <p className="text-xs leading-6 text-[#6B5B51]">{item.hairHealthNote}</p>
+              <div className="relative aspect-[4/4] overflow-hidden rounded-xl bg-[#EFE6DA]">
+                <img
+                  src={item.image}
+                  alt={item.title}
+                  loading="lazy"
+                  className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+                {item.badge && (
+                  <span className="absolute right-2.5 top-2.5 rounded-full bg-[#2A211C]/85 px-2.5 py-1 text-[11px] font-bold text-[#D4AF7A]">
+                    {item.badge}
+                  </span>
+                )}
               </div>
-            </div>
+              <div className="mt-3.5 space-y-1">
+                <span className="text-xs font-semibold text-[#9A7142]">{item.category}</span>
+                <h3 className="text-sm font-bold leading-6 text-[#2A211C]">{item.title}</h3>
+              </div>
+            </Link>
           ))}
         </div>
       </section>

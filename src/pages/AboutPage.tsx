@@ -50,11 +50,11 @@ export function AboutPage() {
         </div>
 
         <div className="lg:col-span-5">
-          <div className="overflow-hidden rounded-[2rem] border border-[#E7DCCE] bg-[#EFE6DA] shadow-xl">
+          <div className="overflow-hidden rounded-[2rem] border border-[#E7DCCE] bg-[#2A211C] shadow-xl">
             <img
-              src="./images/gallery-sombre-caramel.jpg"
-              alt="نمونه کار سامبره کارامل در ماسوم هیر کالریست"
-              className="aspect-[4/5] w-full object-cover"
+              src="./images/masom-portrait.jpg"
+              alt="معصومه هیر کالریست — متخصص رنگ و لایت مو در دماوند و ابسرد"
+              className="aspect-[4/4] w-full object-cover object-top"
             />
           </div>
         </div>

@@ -9,15 +9,15 @@ import { usePageMeta } from '../hooks/usePageMeta';
 const categories: ('همه' | GalleryItem['category'])[] = [
   'همه',
   'بالیاژ',
+  'رنگ‌های خاص',
   'سامبره',
   'لایت و بابی‌لایت',
-  'اصلاح رنگ',
 ];
 
 export function GalleryPage() {
   usePageMeta(
-    'گالری قبل و بعد رنگ و لایت',
-    'نمونه‌کارهای قبل و بعد بالیاژ، سامبره، لایت و اصلاح رنگ در ماسوم هیر کالریست دماوند و ابسرد.',
+    'گالری نمونه‌کارهای واقعی قبل و بعد',
+    'نمونه‌کارهای واقعی قبل و بعد بالیاژ، سیلور پیکسی، بلوند پلاتینه، سامبره و لایت در ماسوم هیر کالریست دماوند و ابسرد.',
   );
 
   const [selected, setSelected] = useState<'همه' | GalleryItem['category']>('همه');
@@ -30,12 +30,13 @@ export function GalleryPage() {
   return (
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
       <div className="max-w-3xl space-y-3">
-        <p className="text-xs font-bold text-[#9A7142]">گالری نمونه‌کارها</p>
+        <p className="text-xs font-bold text-[#9A7142]">گالری نمونه‌کارهای واقعی</p>
         <h1 className="text-3xl font-extrabold text-[#2A211C] sm:text-4xl">
           گالری قبل و بعد رنگ و لایت
         </h1>
         <p className="text-base leading-8 text-[#594A42]">
-          برای مشاهده تغییر قبل و بعد هر نمونه‌کار، دستگیره روی تصویر را به چپ و راست بکشید.
+          نمونه‌کارهای واقعی اجراشده توسط معصومه (ماسوم هیر کالریست) در تناژهای بالیاژ بژ، عسلی،
+          سیلور پیکسی و بلوند پلاتینه.
         </p>
       </div>
 
@@ -70,11 +71,28 @@ export function GalleryPage() {
             key={item.id}
             className="overflow-hidden rounded-3xl border border-[#E7DCCE] bg-white p-5 shadow-xs"
           >
-            <BeforeAfterSlider
-              beforeImage={item.beforeImage}
-              afterImage={item.afterImage}
-              title={item.title}
-            />
+            {item.mode === 'slider' && item.beforeImage && item.afterImage ? (
+              <BeforeAfterSlider
+                beforeImage={item.beforeImage}
+                afterImage={item.afterImage}
+                title={item.title}
+              />
+            ) : (
+              <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-[#EFE6DA]">
+                <img
+                  src={item.image}
+                  alt={item.title}
+                  loading="lazy"
+                  className="h-full w-full object-cover"
+                />
+                {item.badge && (
+                  <span className="absolute right-3 top-3 rounded-full bg-[#2A211C]/85 px-3 py-1 text-xs font-bold text-[#D4AF7A] backdrop-blur-xs">
+                    {item.badge}
+                  </span>
+                )}
+              </div>
+            )}
+
             <div className="mt-5 space-y-2.5">
               <div className="flex items-center justify-between gap-2">
                 <span className="rounded-full bg-[#F3ECE1] px-3 py-1 text-xs font-bold text-[#8A6234]">

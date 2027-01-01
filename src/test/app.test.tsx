@@ -130,4 +130,30 @@ describe('Pages and user flows', () => {
       screen.queryByRole('dialog', { name: /اعلان حریم خصوصی و کوکی‌ها/i }),
     ).not.toBeInTheDocument();
   });
+
+  it('renders the full Bleach Levels Guide article with its 10-level table and FAQs', () => {
+    renderAt('/blog/bleach-levels-guide');
+    expect(
+      screen.getByRole('heading', { name: /آموزش جامع شناخت پایه‌های دکلره مو از صفر تا صد/i }),
+    ).toBeInTheDocument();
+    expect(screen.getByText('پایه ۱')).toBeInTheDocument();
+    expect(screen.getByText('پایه ۱۰')).toBeInTheDocument();
+    expect(screen.getByText('بلوند خیلی خیلی روشن')).toBeInTheDocument();
+    expect(screen.getByText(/آیا پایه ۹ برای رنگ کرمی مناسب است؟/i)).toBeInTheDocument();
+  });
+
+  it('renders the Post-Color Hair Care article with all 8 care tips', () => {
+    renderAt('/blog/post-color-hair-care');
+    expect(
+      screen.getByRole('heading', { name: /رازهای مراقبت از مو بعد از رنگ و دکلره/i }),
+    ).toBeInTheDocument();
+    expect(screen.getByText(/۱\. از شامپوی مناسب موهای رنگ‌شده استفاده کنید/i)).toBeInTheDocument();
+    expect(screen.getByText(/۸\. نوک موهای آسیب‌دیده را مرتب کوتاه کنید/i)).toBeInTheDocument();
+  });
+
+  it('renders real portfolio items on GalleryPage', () => {
+    renderAt('/gallery');
+    expect(screen.getByText(/رنگ خاص سیلور و خاکستری دودی روی مدل پیکسی/i)).toBeInTheDocument();
+    expect(screen.getByText(/بلوند پلاتینه و یخی یکدست/i)).toBeInTheDocument();
+  });
 });
